@@ -10,7 +10,7 @@ By storing every contract, signature, and update on the **Base blockchain**, Bas
 ## 🌐 Overview
 
 Basesig revolutionizes how businesses manage and finance their agreements by combining **digital signatures**, **onchain storage**, and **instant financing**.  
-Each document version is immutable, timestamped, and transparently recorded — enabling all parties to independently verify authenticity.
+Each document version is immutable, timestamped, and transparently recorded enabling all parties to independently verify authenticity.
 
 ### ✳️ Key Features
 
@@ -22,7 +22,7 @@ Each document version is immutable, timestamped, and transparently recorded — 
 
 - **Faster, Transparent Payments**  
   Approved contracts and purchase orders become fundable assets.  
-  Basesig allows suppliers and vendors to **access instant liquidity** once terms are approved — reducing delays and improving cash flow.
+  Basesig allows suppliers and vendors to **access instant liquidity** once terms are approved reducing delays and improving cash flow.
 
 - **Document Traceability**  
   Every update and version can be traced, so businesses always have a clear record of what was agreed upon and when.
@@ -92,4 +92,4 @@ Basesig integrates **document verification**, **signature management**, and **De
 
 ---
 
-### 💡 _"Trust is good. Onchain proof is better."_
+### 💡 "Trust is good. Onchain proof is better."
